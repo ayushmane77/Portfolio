@@ -6,6 +6,7 @@ const Projects = () => {
   const projects = [
     { name: "Gemini Clone", src: "/gemini.png", link: "https://gemini-clone-gold-mu.vercel.app/" },
     { name: "Movies App", src: "/movies.png", link: "https://movies-app-j95y.vercel.app/" },
+    { name: "ThinkPad ", src: "/Thinkpad.png", link: "https://think-pad-frontend.vercel.app/"},
     { name: "News Portal", src: "/News.png", link: "https://github.com/ayushmane77/News-App" },
     { name: "Real Estate", src: "/reasEstate.png", link: "https://papaya-selkie-ce751e.netlify.app/" },
     { name: "Netflix Clone", src: "/Netflix.png", link: "https://github.com/ayushmane77/Netflix-clone" },
